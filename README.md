@@ -15,11 +15,8 @@ Aplicativo para participantes de eventos acadêmicos: programação, check-in po
 
 | Projeto | Situação |
 | :--- | :--- |
-| **Entrega** | **30/11/2026** — Apresentações Executivas (Pitch de UX) |
-| Devolutiva | 07/12/2026 |
 | Valor do Bloco 3 | 16 pontos (Pitch 8 + Documentação e Implementação 8) |
 | Tema | **10 — Eventos Acadêmicos, Credenciamento e Networking** ([todos os temas](docs/TEMAS.md)) |
-| Equipe | _a preencher_ |
 
 O Bloco 3 integra a Unidade 2 (OAT2, 20 pontos): 16 do projeto e 4 de atividades gerais.
 
@@ -79,7 +76,7 @@ Para testar a câmera, abra **Ver códigos de demonstração** em um aparelho e 
 
 Há testes automatizados de regras, de telas e de layout em tamanhos de celular e computador. A cada pull request, o GitHub confere formatação, análise, testes e a geração das versões web e Android. Cada merge na `main` atualiza o site e gera um APK.
 
-Os testes automatizados não substituem o uso em aparelho real. As [verificações manuais](docs/GUIA.md#verificações-manuais) precisam ser registradas pela equipe.
+Os testes automatizados não substituem o uso em aparelho real. As [verificações manuais](docs/GUIA.md#verificações-manuais) ainda estão pendentes.
 
 ## Objetivo
 
@@ -105,112 +102,17 @@ Solução para a gestão de eventos acadêmicos.
 
 **Ligação com a disciplina:** hierarquia de informação no tempo e no espaço, muitos dados em telas pequenas e a "jornada do participante", para que o app ajude na circulação durante o evento.
 
-### Proposta de telas por frente
+### Telas por frente
 
-A divisão abaixo é uma sugestão. As quatro telas do tema se somam às que o contrato pede para os subgrupos.
-
-| Frente | Telas | Responsável |
-| :--- | :--- | :--- |
-| 1. Core & Onboarding | Login/cadastro, home com próximas atividades, configurações da conta | _a preencher_ |
-| 2. Funcionalidade principal | Programação com filtros, detalhe da atividade, check-in por QR Code | _a preencher_ |
-| 3. Relatórios, Histórico & Handoff | Histórico de presença, certificados, networking com cartão virtual | _a preencher_ |
-
-O networking ficou na frente 3 para equilibrar a divisão.
+| Frente | Telas |
+| :--- | :--- |
+| 1. Core & Onboarding | Login/cadastro, home com próximas atividades, configurações da conta |
+| 2. Funcionalidade principal | Programação com filtros, detalhe da atividade, check-in por QR Code |
+| 3. Relatórios, Histórico & Handoff | Histórico de presença, certificados, networking com cartão virtual |
 
 ### Fluxo principal da demonstração
 
 Login → início → filtrar a programação → abrir uma atividade → fazer check-in → ver a presença no histórico → abrir o certificado → compartilhar o cartão virtual
-
-## Telas e divisão da equipe
-
-O mínimo é **1 tela por membro do grupo**, com as telas divididas em 3 subgrupos:
-
-| Subgrupo | Tamanho no contrato | Foco | Responsabilidade |
-| :--- | :--- | :--- | :--- |
-| 1. Core & Onboarding | 3 a 4 alunos | Login/cadastro, alternância de perfis (se houver), home e configurações da conta | Autenticação inicial, persistência básica e identidade visual central |
-| 2. Transacional / Funcionalidade principal | 4 a 5 alunos | Tela central do negócio (ex.: PDV, comparador de preços, quiz) | Fluxos complexos, listagens dinâmicas, filtros avançados e interação principal |
-| 3. Relatórios, Histórico & Handoff | 4 a 5 alunos | Histórico, gráficos, comprovantes/recibos ou exportação, documentação de testes | Telas de feedback, estados vazios e pacote de handoff |
-
-> **Atenção:** esses tamanhos somam de 11 a 14 alunos. Se a equipe tiver só 3 pessoas, a proposta é cada uma assumir um subgrupo, mas isso **precisa ser confirmado com o professor**.
-
-## Etapas
-
-As datas abaixo são uma proposta para o prazo que resta, a partir de 26/11. O contrato define apenas a data de entrega.
-
-### Etapa 1 — Definição e análise (26/11)
-
-**Estudar e analisar:** a dor levantada no Bloco 1, o que foi definido no Bloco 2 e o texto do tema escolhido.
-
-- [ ] Confirmar a equipe e a divisão das frentes
-- [x] Confirmar o tema (10)
-- [ ] Perguntar ao professor o tempo limite do pitch e o formato de envio dos documentos
-- [ ] Listar as telas e o responsável por cada uma
-- [ ] Desenhar o fluxo de navegação
-
-**Pronto quando:** cada pessoa sabe quais telas vai entregar.
-
-### Etapa 2 — Base do projeto (26/11)
-
-**Estudar:** organização de pastas, rotas, tema global e layouts responsivos (`LayoutBuilder`, `MediaQuery`).
-
-- [x] Criar o projeto com `flutter create`
-- [x] Definir a estrutura de pastas e o gerenciamento de estado
-- [x] Configurar cores, tipografia e rotas
-- [x] Criar os dados simulados
-- [x] Anotar as versões do Flutter e do Dart usadas
-
-**Pronto quando:** todos clonam o repositório e executam o app.
-
-### Etapa 3 — Telas e fluxos (27/11 e 28/11)
-
-**Estudar:** formulários e validação, listas, filtros e atualização de estado.
-
-- [x] Frente 1: login/cadastro, home e configurações
-- [x] Frente 2: tela central, listagem, filtros e ação principal
-- [x] Frente 3: histórico, resumo ou gráficos, comprovante e feedback
-- [x] Tratar estados vazios e erros
-- [x] Integrar as três frentes
-
-**Pronto quando:** o fluxo principal funciona do começo ao fim.
-
-### Etapa 4 — Testes (28/11)
-
-**Estudar:** testes de unidade e de widget no Flutter e critérios de usabilidade.
-
-- [x] Escrever os cenários de teste, incluindo os de erro
-- [x] Executar `flutter test`
-- [x] Testar em tamanhos de tela diferentes
-- [ ] Registrar resultados reais, com capturas de tela
-- [ ] Registrar cada falha encontrada e como foi tratada
-
-**Pronto quando:** há evidência de cada teste executado.
-
-### Etapa 5 — Pacote de Handoff (29/11)
-
-Documento complementar ao Bloco 2, sobre a construção e a homologação do software.
-
-- [ ] **Arquitetura de implementação:** como o código foi estruturado
-- [ ] **Guia de reprodução:** como clonar, configurar o ambiente e executar do zero
-- [ ] **Testes:** cenários, validação de funcionamento e evidências de mitigação de falhas
-- [ ] **Referências e rastreabilidade:** fontes citadas corretamente e autoria própria
-- [ ] Pedir a alguém que siga o guia em outro computador
-
-**Pronto quando:** essa pessoa executa o app sem ajuda.
-
-### Etapa 6 — Pitch e Product Demo Day (29/11 e 30/11)
-
-A apresentação deve conter:
-
-- [ ] Resgate da dor (Bloco 1)
-- [ ] Justificativa da solução escolhida
-- [ ] Demonstração prática do app
-- [ ] Avaliação do grau de prontidão para uso real
-
-Preparação:
-
-- [ ] Montar os slides
-- [ ] Dividir as falas e ensaiar cronometrando
-- [ ] Gravar um vídeo do app como reserva, caso a demonstração falhe
 
 ## Critérios de avaliação
 
@@ -238,7 +140,7 @@ Preparação:
 - BELMIRO DO NASCIMENTO, João. *Usabilidade Interface Homem-Máquina*. 2017. Biblioteca Virtual.
 - LEWRICK, Michael; LINK, Patrick; LEIFER, Larry. *A jornada do design thinking: transformação digital prática de equipes, produtos, serviços, negócios e ecossistemas*. Rio de Janeiro: Alta Books, 2019. Minha Biblioteca.
 
-As entradas seguem o texto do contrato. Confiram os dados nas obras antes de formatar as referências finais.
+As entradas seguem o texto do contrato.
 
 ## Fonte
 
