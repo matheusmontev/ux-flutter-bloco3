@@ -25,6 +25,14 @@ O Bloco 3 integra a Unidade 2 (OAT2, 20 pontos): 16 do projeto e 4 de atividades
 
 O evento do aplicativo, a **Semana Acadêmica de Tecnologia**, é fictício, assim como as pessoas e os horários.
 
+## Vídeo de apresentação
+
+<a href="docs/video/presente.mp4"><img src="docs/video/presente-capa.jpg" alt="Capa do vídeo: logo do Presente com as áreas programação, check-in, certificados e networking" width="360"></a>
+
+[▶ Assistir ao vídeo](docs/video/presente.mp4) (49 segundos, com som)
+
+O vídeo foi montado com capturas do aplicativo na web, com animações, narração e um perfil fictício. O check-in mostrado usa **Simular leitura do QR Code**, sem a câmera.
+
 ## O que o aplicativo faz
 
 | Área | O que a pessoa faz |
